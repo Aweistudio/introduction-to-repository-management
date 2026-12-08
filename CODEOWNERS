@@ -1,0 +1,3 @@
+# Core functionality - changes here should be rare!
+/src/app.py @Aweistudio
+/src/backend/database.py @Aweistudio
